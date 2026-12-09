@@ -1,7 +1,5 @@
 import type { EngineInterface, Register } from 'claude-code'
 
-const SERVER = 'ccd_sidebar'
-
 const VIEWS = {
   folders: { label: 'Folders', args: { group_by: 'project', sort_by: 'recency', ascending: false } },
   recent: { label: 'Recent', args: { group_by: 'none', sort_by: 'recency', ascending: false } },
@@ -16,7 +14,7 @@ type ViewName = keyof typeof VIEWS
 async function apply($: EngineInterface, name: ViewName): Promise<string> {
   const view = VIEWS[name]
   try {
-    const result = await $.mcp.call(SERVER, 'set_view', { ...view.args })
+    const result = await $.mcp.call('ccd_sidebar', 'set_view', { ...view.args })
     if (result.isError) {
       $.ui.toast(`Sidebar: could not switch to ${view.label}`)
       return `Could not switch the sidebar to ${view.label}.`
