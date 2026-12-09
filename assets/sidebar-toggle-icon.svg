@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2f4a"/>
+      <stop offset="1" stop-color="#14162a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="232" fill="url(#bg)"/>
+  <!-- window -->
+  <rect x="152" y="212" width="720" height="600" rx="64" fill="#f4efe6"/>
+  <!-- sidebar rail -->
+  <path d="M152 276a64 64 0 0 1 64-64h140v600H216a64 64 0 0 1-64-64z" fill="#d9d1c1"/>
+  <!-- sidebar rows -->
+  <rect x="190" y="276" width="128" height="40" rx="20" fill="#14162a"/>
+  <rect x="190" y="352" width="96" height="28" rx="14" fill="#8d8676"/>
+  <rect x="190" y="410" width="112" height="28" rx="14" fill="#8d8676"/>
+  <rect x="190" y="468" width="84" height="28" rx="14" fill="#8d8676"/>
+  <!-- toggle -->
+  <rect x="440" y="450" width="344" height="124" rx="62" fill="#e0775a"/>
+  <circle cx="722" cy="512" r="46" fill="#f4efe6"/>
+  <!-- chat lines -->
+  <rect x="440" y="276" width="260" height="28" rx="14" fill="#c9c1b0"/>
+  <rect x="440" y="332" width="344" height="28" rx="14" fill="#c9c1b0"/>
+  <rect x="440" y="388" width="200" height="28" rx="14" fill="#c9c1b0"/>
+  <rect x="440" y="650" width="300" height="28" rx="14" fill="#c9c1b0"/>
+</svg>

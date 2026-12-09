@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+# The engine writes these next to a mod while it is loaded.
+.claude-plugin/types/
+tsconfig.json

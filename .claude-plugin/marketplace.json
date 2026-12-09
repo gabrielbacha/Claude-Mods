@@ -1,0 +1,14 @@
+{
+  "name": "claude-mods",
+  "description": "Small mods for the Claude desktop app by Gabriel Bacha.",
+  "owner": {
+    "name": "Gabriel Bacha"
+  },
+  "plugins": [
+    {
+      "name": "sidebar-toggle",
+      "source": "./plugins/sidebar-toggle",
+      "description": "Switch the Claude desktop app's Code-tab sidebar between Folders, Recent, Status, Date and Oldest first with one click or a slash command."
+    }
+  ]
+}

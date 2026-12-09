@@ -1,0 +1,11 @@
+{
+  "name": "sidebar-toggle",
+  "version": "0.1.0",
+  "description": "Switch the Claude desktop app's Code-tab sidebar between Folders, Recent, Status, Date and Oldest first with one click or a slash command.",
+  "author": { "name": "Gabriel Bacha" },
+  "homepage": "https://mindfulapps.xyz/claude-mods/?utm_source=github&utm_medium=referral&utm_campaign=claude_mods&utm_content=manifest_homepage",
+  "repository": "https://github.com/gabrielbacha/Claude-Mods",
+  "license": "MIT",
+  "keywords": ["claude-code", "mod", "sidebar", "desktop"],
+  "icon": "./.claude-plugin/icon.png"
+}
