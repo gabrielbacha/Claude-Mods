@@ -50,7 +50,7 @@ Each button shows a short toast with the view it switched to. The four view butt
 
 ## What `sidebar-toggle` runs, calls and sends
 
-- **Hooks.** At session start it registers five slash commands (`/folders`, `/recent`, `/by-status`, `/by-date`, `/oldest`). It answers each command with one call, and it draws one row of buttons above the prompt in the desktop app. It does not see or change your prompts, messages, tool calls or tool results.
+- **Hooks.** At session start it registers five slash commands (`/folders`, `/recent`, `/by-status`, `/by-date`, `/oldest`). It answers each command with one call, and it draws one row of buttons above the prompt in the desktop app. When a session starts or the app connects, it asks the app to redraw that row. It does not see or change your prompts, messages, tool calls or tool results.
 - **The only call it makes.** When you press a button or run a command, it calls one tool, `set_view`, on the Claude desktop app's own sidebar server (`ccd_sidebar`). It passes only `group_by`, `sort_by` and `ascending`. Nothing else is called. The call is written as fixed text in `plugins/sidebar-toggle/hooks/register.tsx`.
 - **What it sends and where.** Nothing leaves your computer. It makes no network requests, fetches nothing, runs no programs and reads or writes no files. It shows a short toast with the name of the view it switched to.
 

@@ -34,8 +34,18 @@ export const register: Register = on => {
     await $.command.register({ name: 'by-status', description: 'Sidebar: group sessions by status (unread, needs input, ...)' })
     await $.command.register({ name: 'by-date', description: 'Sidebar: group sessions by date' })
     await $.command.register({ name: 'oldest', description: 'Sidebar: oldest sessions first' })
+    $.ui.invalidate('ui.render')
 
     return next(e)
+  })
+
+  // The app can ask for the row before it is ready and keep the empty answer,
+  // so ask it to draw again when it connects.
+  on('session.attach', async ($, e, next) => {
+    const attached = await next(e)
+    $.ui.invalidate('ui.render')
+
+    return attached
   })
 
   on('command.run', { command: 'folders' }, async $ => ({ text: await apply($, 'folders') }))
